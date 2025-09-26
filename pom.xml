@@ -64,13 +64,6 @@
 			<scope>compileOnly</scope>
 		</dependency>
 
-		<!-- Suporte ao annotation processor do Lombok -->
-		<dependency>
-			<groupId>org.projectlombok</groupId>
-			<artifactId>lombok</artifactId>
-			<version>1.18.30</version>
-			<scope>annotationProcessor</scope>
-		</dependency>
 
 		<!-- Spring Boot Configuration Processor (opcional, útil para @ConfigurationProperties) -->
 		<dependency>
